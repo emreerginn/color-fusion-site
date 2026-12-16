@@ -1,0 +1,6 @@
+:root{color-scheme:dark}
+body{margin:0;background:#100B24;color:#F4EFFF;font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+main{max-width:720px;margin:0 auto;padding:40px 20px 64px}
+h1{font-size:28px;margin:0 0 4px}h2{font-size:19px;margin:32px 0 8px}
+p,li{color:#D6CCEA}.muted{color:#76698F;font-size:14px}
+a{color:#FFD166}nav a{margin-right:16px}code{background:#1C1431;padding:1px 6px;border-radius:6px}
